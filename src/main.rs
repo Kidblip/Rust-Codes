@@ -6,7 +6,7 @@ use colored::*;
 fn main() {
     println!("Guess The Number!");
 
-    let secret_number = rand::thread_rng().gen_range(1,101);
+    let secret_number = rand::rng().random_range(10..=99);
 
     // println!("the Secret Number is :{}",secret_number );
 
